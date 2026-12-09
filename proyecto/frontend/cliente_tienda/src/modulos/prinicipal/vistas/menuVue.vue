@@ -20,6 +20,9 @@
                     <li class="navbar-item margin">
                         <RouterLink class="nav-link item" to="/ventas">Ventas</RouterLink>
                     </li>
+                    <li class="navbar-item margin">
+                        <RouterLink class="nav-link item" to="/color">Colores</RouterLink>
+                    </li>
                </ul>
             </div>
             </div>

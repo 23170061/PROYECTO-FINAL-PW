@@ -10,7 +10,7 @@
             </RouterLink>
         </div>
    </section>
-   <table class="table table-striped">
+   <table class="table table-striped text-center">
         <thead>
             <tr>
                 <th>Clave</th>
