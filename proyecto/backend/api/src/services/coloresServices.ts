@@ -36,7 +36,7 @@ export const agregarColor = async (nuevo: coloresNuevo) =>{
 
 export const actualizarColor = async (actualizado:colores) =>{
     try {
-        const [results] = await conexion.query("UPDATE colores SET nombre=?,estatus=? WHERE id=?",[actualizado.nombre,actualizado.estatus,actualizado.id_color]); 
+        const [results] = await conexion.query("UPDATE colores SET nombre=?,estatus=? WHERE id_color=?",[actualizado.nombre,actualizado.estatus,actualizado.id_color]); 
         return results;
     } catch (error) {
         return {error: "No se puede actualizar el color"}
