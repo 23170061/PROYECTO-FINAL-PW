@@ -20,7 +20,8 @@ router.post('/',async (req:Request,res:Response) =>{
         const {nombre,estatus} = req.body;
         const nuevo = await coloresServices.agregarColor({
             nombre,
-            estatus});
+            estatus
+        });
             res.send(nuevo);
     } catch (error) {
         res.send("Error en los datos");

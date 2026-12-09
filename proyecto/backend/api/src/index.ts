@@ -11,10 +11,12 @@ app.use(cors());
 import tallaRutas from './routes/tallaRutas.js'
 import coloresRutas from './routes/coloresRutas.js'
 import productosRutas from './routes/productosRutas.js'
+import categoriasRutas from './routes/categoriasRutas.js'
 //Activar una ruta base para talla
 app.use('/api/talla',tallaRutas);
 app.use('/api/colores',coloresRutas);
 app.use('/api/productos',productosRutas);
+app.use('/api/categorias',categoriasRutas);
 //Puerto para escuchar las peticiones del cliente (FrontEnd);
 const PUERTO = 3001;
 //Agregar la ruta Raíz (/)
