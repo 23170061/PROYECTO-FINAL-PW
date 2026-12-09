@@ -1,20 +1,21 @@
 import mysql from 'mysql2/promise';
-import type { ventaSimple, VentaSimpleNueva } from '../tiposVentaSimple.js';
+import type {VentaSimpleNueva } from '../tiposVentaSimple.js';
 
 const conexion = mysql.createPool({
     host: 'localhost',
     database: 'tiendaropa',
     user: 'root',
     password: '',
-    port: 3306
+    port: 3306,
+    decimalNumbers: true
 });
 
 export const obtieneVentaSimple = async () =>{
     try {
-        const [results] = await conexion.query("SELECT * from ventasimple");
+        const [results] = await conexion.query("SELECT vs.*, p.nombre FROM ventasimple vs JOIN productos p ON vs.id_producto = p.id_producto");
         return results;
     } catch (error) {
-        return {error: "No se pueden obtener las ventas"};
+        return {error: "No se puede obtener el carrito"};
     }
 }
 export const encuentraVentaSimple = async (id:number) =>{

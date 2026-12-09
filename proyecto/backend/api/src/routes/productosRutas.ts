@@ -14,7 +14,7 @@ router.get('/:id',async (req:Request,res:Response) =>{
     let productos = await productosServices.encuentraProducto(Number(req.params.id));
     res.send(productos);
 });
-//Agregar datos a la tabla de tallas
+//Agregar datos a la tabla de productos
 router.post('/',async (req:Request,res:Response) =>{
     try {
         const {codigo, nombre, descripcion, id_categoria, id_talla, id_color, precio_compra, precio_venta, existencia, estatus} = req.body;
@@ -49,7 +49,7 @@ router.put('/',async (req:Request,res:Response) =>{
     }
 })
 
-//Eliminar o borrar un registro de tallas
+//Eliminar o borrar un registro de productos
 router.delete('/', async (req:Request,res:Response) =>{
     try {
         const {id_producto} = req.body; // cast <---- string a number
