@@ -40,7 +40,7 @@ const { agregarProductos,mensaje } = useProductos();
         nombre: '',
         descripcion: '',
         existencia: 0,
-        estatus: 0
+        estatus: 1
     })
 </script>
 

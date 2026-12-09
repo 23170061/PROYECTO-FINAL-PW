@@ -39,7 +39,7 @@ const { agregarCategorias,mensaje } = useCategorias();
         id_categoria: 0,
         nombre: '',
         descripcion: '',
-        estatus: 0
+        estatus: 1
     })
 </script>
 

@@ -34,7 +34,7 @@ const { agregarColor,mensaje } = useColor();
     let color = ref<ColorAgregar>({
         id_color: 0,
         nombre: '',
-        estatus: 0
+        estatus: 1
     })
 </script>
 

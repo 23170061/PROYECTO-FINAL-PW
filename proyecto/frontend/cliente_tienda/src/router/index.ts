@@ -18,6 +18,11 @@ import productosBorrarVue from '@/modulos/talla/vistas/productosBorrarVue.vue'
 import productosEditarVue from '@/modulos/talla/vistas/productosEditarVue.vue'
 import productosVue from '@/modulos/talla/vistas/productosVue.vue'
 
+import clientesAgregarVue from '@/modulos/talla/vistas/clientesAgregarVue.vue'
+import clientesBorrarVue from '@/modulos/talla/vistas/clientesBorrarVue.vue'
+import clientesEditarVue from '@/modulos/talla/vistas/clientesEditarVue.vue'
+import clientesVue from '@/modulos/talla/vistas/clientesVue.vue'
+
 import { createRouter, createWebHistory } from 'vue-router'
 // import HomeView from '../views/HomeView.vue'
 
@@ -116,6 +121,28 @@ const router = createRouter({
       path: '/productos/:id/borrar',
       name: 'productosBorrar',
       component: productosBorrarVue
+    },
+
+    //CLIENTES
+    {
+      path: '/clientes',
+      name: 'clientes',
+      component: clientesVue
+    },
+    {
+      path: '/clientes/agregar',
+      name: 'clientesAgregar',
+      component: clientesAgregarVue
+    },
+    {
+      path: '/clientes/:id/editar',
+      name: 'clientesEditar',
+      component: clientesEditarVue
+    },
+    {
+      path: '/clientes/:id/borrar',
+      name: 'clientesBorrar',
+      component: clientesBorrarVue
     },
   ],
 })

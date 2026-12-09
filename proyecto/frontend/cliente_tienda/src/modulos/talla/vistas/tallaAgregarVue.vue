@@ -34,7 +34,7 @@ const { agregarTalla,mensaje } = useTalla();
     let talla = ref<TallaAgregar>({
         id_talla: 0,
         nombre: '',
-        estatus: 0
+        estatus: 1
     })
 </script>
 
