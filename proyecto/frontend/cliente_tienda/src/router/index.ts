@@ -8,6 +8,16 @@ import colorBorrarVue from '@/modulos/talla/vistas/colorBorrarVue.vue'
 import colorEditarVue from '@/modulos/talla/vistas/colorEditarVue.vue'
 import colorVue from '@/modulos/talla/vistas/colorVue.vue'
 
+import categoriasAgregarVue from '@/modulos/talla/vistas/categoriasAgregarVue.vue'
+import categoriasBorrarVue from '@/modulos/talla/vistas/categoriasBorrarVue.vue'
+import categoriasEditarVue from '@/modulos/talla/vistas/categoriasEditarVue.vue'
+import categoriasVue from '@/modulos/talla/vistas/categoriasVue.vue'
+
+import productosAgregarVue from '@/modulos/talla/vistas/productosAgregarVue.vue'
+import productosBorrarVue from '@/modulos/talla/vistas/productosBorrarVue.vue'
+import productosEditarVue from '@/modulos/talla/vistas/productosEditarVue.vue'
+import productosVue from '@/modulos/talla/vistas/productosVue.vue'
+
 import { createRouter, createWebHistory } from 'vue-router'
 // import HomeView from '../views/HomeView.vue'
 
@@ -19,6 +29,8 @@ const router = createRouter({
     //   name: 'home',
     //   component: HomeView,
     // },
+
+    //TALLAS
     {
       path: '/talla',
       name: 'talla',
@@ -39,6 +51,8 @@ const router = createRouter({
       name: 'tallaBorrar',
       component: tallaBorrarVue
     },
+
+    //COLORES
     {
       path: '/color',
       name: 'color',
@@ -58,6 +72,50 @@ const router = createRouter({
       path: '/color/:id/borrar',
       name: 'colorBorrar',
       component: colorBorrarVue
+    },
+
+    //CATEGORIAS DE ROPA
+    {
+      path: '/categorias',
+      name: 'categorias',
+      component: categoriasVue
+    },
+    {
+      path: '/categorias/agregar',
+      name: 'categoriasAgregar',
+      component: categoriasAgregarVue
+    },
+    {
+      path: '/categorias/:id/editar',
+      name: 'categoriasEditar',
+      component: categoriasEditarVue
+    },
+    {
+      path: '/categorias/:id/borrar',
+      name: 'categoriasBorrar',
+      component: categoriasBorrarVue
+    },
+
+    //PRODUCTOS
+    {
+      path: '/productos',
+      name: 'productos',
+      component: productosVue
+    },
+    {
+      path: '/productos/agregar',
+      name: 'productosAgregar',
+      component: productosAgregarVue
+    },
+    {
+      path: '/productos/:id/editar',
+      name: 'productosEditar',
+      component: productosEditarVue
+    },
+    {
+      path: '/productos/:id/borrar',
+      name: 'productosBorrar',
+      component: productosBorrarVue
     },
   ],
 })

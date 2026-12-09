@@ -9,16 +9,22 @@
             <div class="navbar-nav">
                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                     <li class="navbar-item margin">
-                        <RouterLink class="nav-link item" to="/talla">Tallas</RouterLink>
-                    </li>
-                    <li class="navbar-item margin">
                         <RouterLink class="nav-link item" to="/clientes">Clientes</RouterLink>
                     </li>
                     <li class="navbar-item margin">
-                        <RouterLink class="nav-link item" to="/articulos">Artículos</RouterLink>
+                        <RouterLink class="nav-link item" to="/productos">Productos</RouterLink>
                     </li>
                     <li class="navbar-item margin">
                         <RouterLink class="nav-link item" to="/ventas">Ventas</RouterLink>
+                    </li>
+                    <li class="navbar-item margin">
+                        <RouterLink class="nav-link item" to="/categorias">Categorías de ropa</RouterLink>
+                    </li>
+                    <li class="navbar-item margin">
+                        <RouterLink class="nav-link item" to="/detalle">Detalle de ventas</RouterLink>
+                    </li>
+                    <li class="navbar-item margin">
+                        <RouterLink class="nav-link item" to="/talla">Tallas</RouterLink>
                     </li>
                     <li class="navbar-item margin">
                         <RouterLink class="nav-link item" to="/color">Colores</RouterLink>
