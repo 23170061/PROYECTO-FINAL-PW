@@ -23,6 +23,9 @@ import clientesBorrarVue from '@/modulos/talla/vistas/clientesBorrarVue.vue'
 import clientesEditarVue from '@/modulos/talla/vistas/clientesEditarVue.vue'
 import clientesVue from '@/modulos/talla/vistas/clientesVue.vue'
 
+import detallesVue from '@/modulos/talla/vistas/detallesVue.vue'
+
+
 import { createRouter, createWebHistory } from 'vue-router'
 // import HomeView from '../views/HomeView.vue'
 
@@ -143,6 +146,13 @@ const router = createRouter({
       path: '/clientes/:id/borrar',
       name: 'clientesBorrar',
       component: clientesBorrarVue
+    },
+
+    //DETALLES DE VENTAS
+    {
+      path: '/detalles',
+      name: 'detalles',
+      component: detallesVue
     },
   ],
 })

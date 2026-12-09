@@ -21,7 +21,7 @@
                         <RouterLink class="nav-link item" to="/categorias">Categorías de ropa</RouterLink>
                     </li>
                     <li class="navbar-item margin">
-                        <RouterLink class="nav-link item" to="/detalle">Detalle de ventas</RouterLink>
+                        <RouterLink class="nav-link item" to="/detalles">Detalle de ventas</RouterLink>
                     </li>
                     <li class="navbar-item margin">
                         <RouterLink class="nav-link item" to="/talla">Tallas</RouterLink>
