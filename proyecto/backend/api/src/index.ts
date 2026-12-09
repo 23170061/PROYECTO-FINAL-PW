@@ -9,8 +9,10 @@ app.use(express.json());
 app.use(cors());
 //Importamos las rutas para la talla
 import tallaRutas from './routes/tallaRutas.js'
+import coloresRutas from './routes/coloresRutas.js'
 //Activar una ruta base para talla
 app.use('/api/talla',tallaRutas);
+app.use('/api/colores',coloresRutas);
 //Puerto para escuchar las peticiones del cliente (FrontEnd);
 const PUERTO = 3001;
 //Agregar la ruta Raíz (/)
