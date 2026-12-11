@@ -7,13 +7,13 @@
    <table class="table table-striped text-center">
         <thead>
             <tr>
-                <th>Clave</th>
-                <th>Clave de venta</th>
-                <th>Clave de producto</th>
-                <th>Cantidad</th>
-                <th>Precio unitario</th>
-                <th>Descuento</th>
-                <th>Importe</th>
+                <th>Folio</th>
+                <th>Id Usuario</th>
+                <th>Id Cliente</th>
+                <th>Fecha</th>
+                <th>Total</th>
+                <th>Metodo de Pago</th>
+                <th>Estatus</th>
                 <th></th>
             </tr>
         </thead>
@@ -22,13 +22,13 @@
                 <td class="centrado" colspan="8">Sin ventas registradas</td>
             </tr>
             <tr v-else v-for="(detalle,index) in detalles" :key="index">
-                <td>{{ detalle.id_detalle }}</td>
-                <td>{{ detalle.id_venta }}</td>
-                <td>{{ detalle.id_producto }}</td>
-                <td>{{ detalle.cantidad }}</td>
-                <td>{{ detalle.precio_unitario }}</td>
-                <td>{{ detalle.descuento }}</td>
-                <td>{{ detalle.importe }}</td>
+                <td>{{ detalle.folio }}</td>
+                <td>{{ detalle.id_usuario }}</td>
+                <td>{{ detalle.id_cliente }}</td>
+                <td>{{ detalle.fecha }}</td>
+                <td>{{ detalle.total }}</td>
+                <td>{{ detalle.metodo_pago }}</td>
+                <td>{{ detalle.estatus }}</td>
             </tr>
         </tbody>
    </table>

@@ -4,8 +4,11 @@
             <div class="card-header">
                 <h4>Agregar Cliente</h4>
             </div>
-            <div v-if="mensaje == 1" class="alert alert-success" role="alert">
-                Datos agregados con éxito
+            <div v-if="mensaje == 1">
+                {{ $router.back() }}
+            </div>
+            <div v-else-if="mensaje == 2" class="alert alert-danger" role="alert">
+                Error al agregar los datos
             </div>
             <div class="card-body">
                 <div class="mb-3">

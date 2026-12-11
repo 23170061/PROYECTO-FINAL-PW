@@ -23,6 +23,8 @@ export const useClientes = () =>{
         const respuesta = await clientesAPI.put('/',clientes);
         if(respuesta.data.affectedRows >=1){
             mensaje.value = 1
+        } else {
+            mensaje.value = 2
         }
     }
 
@@ -30,12 +32,16 @@ export const useClientes = () =>{
         const respuesta = await clientesAPI.post('/',clientes);
         if(respuesta.data.affectedRows >= 1){
             mensaje.value = 1;
+        } else {
+            mensaje.value = 2
         }
     }
     const borrarClientes = async (clientes:Clientes) =>{
         const respuesta = await clientesAPI.delete('/',{data:{id_cliente: clientes.id_cliente}});
         if(respuesta.data.fieldCount == 0){
             mensaje.value = 1;
+        } else {
+            mensaje.value = 2
         }
     }
 

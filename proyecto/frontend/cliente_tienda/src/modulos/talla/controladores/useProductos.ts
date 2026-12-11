@@ -23,6 +23,8 @@ export const useProductos = () =>{
         const respuesta = await productosAPI.put('/',productos);
         if(respuesta.data.affectedRows >=1){
             mensaje.value = 1
+        } else {
+            mensaje.value = 2
         }
     }
 
@@ -30,12 +32,16 @@ export const useProductos = () =>{
         const respuesta = await productosAPI.post('/',productos);
         if(respuesta.data.affectedRows >= 1){
             mensaje.value = 1;
+        } else {
+            mensaje.value = 2
         }
     }
     const borrarProductos = async (productos:Productos) =>{
         const respuesta = await productosAPI.delete('/',{data:{id_producto: productos.id_producto}});
         if(respuesta.data.fieldCount == 0){
             mensaje.value = 1;
+        } else {
+            mensaje.value = 2
         }
     }
 

@@ -1,9 +1,9 @@
 export interface Detalles {
-    id_detalle: number,
-    id_venta: number,
-    id_producto: number,
-    cantidad: number,
-    precio_unitario: number,
-    descuento: number,
-    importe: number,
+    folio: string,
+    id_usuario: number,
+    id_cliente: number,
+    fecha: string,
+    total: number,
+    metodo_pago: string,
+    estatus: string,
 }

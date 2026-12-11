@@ -23,6 +23,8 @@ export const useTalla = () =>{
         const respuesta = await tallaAPI.put('/',talla);
         if(respuesta.data.affectedRows >=1){
             mensaje.value = 1
+        } else {
+            mensaje.value = 2
         }
     }
 
@@ -30,12 +32,16 @@ export const useTalla = () =>{
         const respuesta = await tallaAPI.post('/',talla);
         if(respuesta.data.affectedRows >= 1){
             mensaje.value = 1;
+        } else {
+            mensaje.value = 2
         }
     }
     const borrarTalla = async (talla:Talla) =>{
         const respuesta = await tallaAPI.delete('/',{data:{id_talla: talla.id_talla}});
         if(respuesta.data.fieldCount == 0){
             mensaje.value = 1;
+        } else {
+            mensaje.value = 2
         }
     }
 

@@ -23,6 +23,8 @@ export const useColor = () =>{
         const respuesta = await colorAPI.put('/',color);
         if(respuesta.data.affectedRows >=1){
             mensaje.value = 1
+        } else {
+            mensaje.value = 2
         }
     }
 
@@ -30,12 +32,16 @@ export const useColor = () =>{
         const respuesta = await colorAPI.post('/',color);
         if(respuesta.data.affectedRows >= 1){
             mensaje.value = 1;
+        } else {
+            mensaje.value = 2
         }
     }
     const borrarColor = async (color:Color) =>{
         const respuesta = await colorAPI.delete('/',{data:{id_color: color.id_color}});
         if(respuesta.data.fieldCount == 0){
             mensaje.value = 1;
+        } else {
+            mensaje.value = 2
         }
     }
 
