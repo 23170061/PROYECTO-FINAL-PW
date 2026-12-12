@@ -40,9 +40,7 @@ export const useCategorias = () =>{
         const respuesta = await categoriasAPI.delete('/',{data:{id_categoria: categorias.id_categoria}});
         if(respuesta.data.fieldCount == 0){
             mensaje.value = 1;
-        } else {
-            mensaje.value = 2
-        }
+        } 
     }
 
     return{

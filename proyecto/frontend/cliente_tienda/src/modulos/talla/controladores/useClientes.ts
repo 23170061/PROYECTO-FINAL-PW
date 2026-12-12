@@ -40,9 +40,7 @@ export const useClientes = () =>{
         const respuesta = await clientesAPI.delete('/',{data:{id_cliente: clientes.id_cliente}});
         if(respuesta.data.fieldCount == 0){
             mensaje.value = 1;
-        } else {
-            mensaje.value = 2
-        }
+        } 
     }
 
     return{
