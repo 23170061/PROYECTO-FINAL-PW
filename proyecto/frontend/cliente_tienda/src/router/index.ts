@@ -25,6 +25,8 @@ import clientesVue from '@/modulos/talla/vistas/clientesVue.vue'
 
 import detallesVue from '@/modulos/talla/vistas/detallesVue.vue'
 
+import ventasVue from '@/modulos/talla/vistas/ventasVue.vue'
+
 
 import { createRouter, createWebHistory } from 'vue-router'
 // import HomeView from '../views/HomeView.vue'
@@ -153,6 +155,11 @@ const router = createRouter({
       path: '/detalles',
       name: 'detalles',
       component: detallesVue
+    },
+    {
+      path: '/ventas',
+      name: 'ventas',
+      component: ventasVue
     },
   ],
 })
